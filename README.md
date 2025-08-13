@@ -8,7 +8,5 @@ Petit projet de laboratoire pour pratiquer GitHub : licence, Markdown, Issues et
 
 \## Site
 
-(Lien ajouté après activation de GitHub Pages)
-
-
+\[c'est ca mon site]: https://zaidmess.github.io/mon-projet-github/
 
